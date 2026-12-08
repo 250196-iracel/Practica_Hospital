@@ -1,0 +1,198 @@
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~
+$ ls
+ AndroidStudioProjects/   Music/
+ AppData/                'My project'/
+'Configuración local'@    NTUSER.DAT
+ Contacts/                ntuser.dat.LOG1
+ Cookies@                 ntuser.dat.LOG2
+'Datos de programa'@      NTUSER.DAT{c4d57c65-aadf-11f0-bfc6-346f2420f16a}.TM.blf
+ Desktop/                 NTUSER.DAT{c4d57c65-aadf-11f0-bfc6-346f2420f16a}.TMContainer00000000000000000001.regtrans-ms
+ Documents/               NTUSER.DAT{c4d57c65-aadf-11f0-bfc6-346f2420f16a}.TMContainer00000000000000000002.regtrans-ms
+ Downloads/               ntuser.ini
+ eclipse/                 OneDrive/
+ eclipse-workspace/       Pictures/
+ edb_pgagent_pg18.exe*    Plantillas@
+ edb_pgbouncer.exe*       Postman/
+'Entorno de red'@         Reciente@
+ Favorites/              'Saved Games'/
+ Impresoras@              Searches/
+ Links/                   SendTo@
+'Menú Inicio'@            Videos/
+'Mis documentos'@
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~
+$ git config --global user.name "250196-iracel"
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~
+$ git config --global user.email "250196@utxicotepec.edu.mx"
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~
+$ ls
+ AndroidStudioProjects/   Music/
+ AppData/                'My project'/
+'Configuración local'@    NTUSER.DAT
+ Contacts/                ntuser.dat.LOG1
+ Cookies@                 ntuser.dat.LOG2
+'Datos de programa'@      NTUSER.DAT{c4d57c65-aadf-11f0-bfc6-346f2420f16a}.TM.blf
+ Desktop/                 NTUSER.DAT{c4d57c65-aadf-11f0-bfc6-346f2420f16a}.TMContainer00000000000000000001.regtrans-ms
+ Documents/               NTUSER.DAT{c4d57c65-aadf-11f0-bfc6-346f2420f16a}.TMContainer00000000000000000002.regtrans-ms
+ Downloads/               ntuser.ini
+ eclipse/                 OneDrive/
+ eclipse-workspace/       Pictures/
+ edb_pgagent_pg18.exe*    Plantillas@
+ edb_pgbouncer.exe*       Postman/
+'Entorno de red'@         Reciente@
+ Favorites/              'Saved Games'/
+ Impresoras@              Searches/
+ Links/                   SendTo@
+'Menú Inicio'@            Videos/
+'Mis documentos'@
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~
+$ gti clone https://github.com/frida-250411/ElTioRichi.git
+bash: gti: command not found
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~
+$ git clone https://github.com/frida-250411/ElTioRichi.git
+Cloning into 'ElTioRichi'...
+remote: Enumerating objects: 15, done.
+remote: Counting objects: 100% (15/15), done.
+remote: Compressing objects: 100% (11/11), done.
+remote: Total 15 (delta 3), reused 13 (delta 1), pack-reused 0 (from 0)
+Receiving objects: 100% (15/15), done.
+Resolving deltas: 100% (3/3), done.
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~
+$ ls
+ AndroidStudioProjects/  'Mis documentos'@
+ AppData/                 Music/
+'Configuración local'@   'My project'/
+ Contacts/                NTUSER.DAT
+ Cookies@                 ntuser.dat.LOG1
+'Datos de programa'@      ntuser.dat.LOG2
+ Desktop/                 NTUSER.DAT{c4d57c65-aadf-11f0-bfc6-346f2420f16a}.TM.blf
+ Documents/               NTUSER.DAT{c4d57c65-aadf-11f0-bfc6-346f2420f16a}.TMContainer00000000000000000001.regtrans-ms
+ Downloads/               NTUSER.DAT{c4d57c65-aadf-11f0-bfc6-346f2420f16a}.TMContainer00000000000000000002.regtrans-ms
+ eclipse/                 ntuser.ini
+ eclipse-workspace/       OneDrive/
+ edb_pgagent_pg18.exe*    Pictures/
+ edb_pgbouncer.exe*       Plantillas@
+ ElTioRichi/              Postman/
+'Entorno de red'@         Reciente@
+ Favorites/              'Saved Games'/
+ Impresoras@              Searches/
+ Links/                   SendTo@
+'Menú Inicio'@            Videos/
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~
+$ cd ElTioRichi/
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (main)
+$ git init Iracel
+Initialized empty Git repository in C:/Users/PC-10/ElTioRichi/Iracel/.git/
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (main)
+$ rm -rf Iracel
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (main)
+$ git fetch origin
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (main)
+$ git checkout Iracel
+branch 'Iracel' set up to track 'origin/Iracel'.
+Switched to a new branch 'Iracel'
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ touch index.html iracel.html
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ code -r index.html iracel.html
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git push origin Iracel
+info: please complete authentication in your browser...
+remote: Permission to frida-250411/ElTioRichi.git denied to 250196-iracel.
+fatal: unable to access 'https://github.com/frida-250411/ElTioRichi.git/': The requested URL returned error: 403
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git push origin Iracel
+info: please complete authentication in your browser...
+Everything up-to-date
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git add .
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git commit -m "Agrego index.html e iracel.html"
+[Iracel b252b2c] Agrego index.html e iracel.html
+ 2 files changed, 27 insertions(+)
+ create mode 100644 index.html
+ create mode 100644 iracel.html
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git push origin Iracel
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 665 bytes | 665.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/frida-250411/ElTioRichi.git
+   85407c2..b252b2c  Iracel -> Iracel
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git add iracel.html 
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git commit -m "Agrego iracel.html"
+On branch Iracel
+Your branch is up to date with 'origin/Iracel'.
+
+nothing to commit, working tree clean
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git reset --soft HEAD~1
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git reset
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git add index.html
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git commit -m "Agrego index.html"
+[Iracel 33b801e] Agrego index.html
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 index.html
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git add iracel.html 
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git commit -m "Agrego iracel.html"
+[Iracel c699d5a] Agrego iracel.html
+ 1 file changed, 27 insertions(+)
+ create mode 100644 iracel.html
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ git push --force origin Iracel
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (5/5), done.
+Writing objects: 100% (6/6), 836 bytes | 836.00 KiB/s, done.
+Total 6 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), done.
+To https://github.com/frida-250411/ElTioRichi.git
+ + b252b2c...c699d5a Iracel -> Iracel (forced update)
+
+PC-10@DESKTOP-JNA49AM MINGW64 ~/ElTioRichi (Iracel)
+$ 
+
+
+
+
+
+
+
